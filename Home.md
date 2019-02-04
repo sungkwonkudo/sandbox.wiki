@@ -1,4 +1,4 @@
-[Test](###test)
+[Test](#test)
 a
 
 a
